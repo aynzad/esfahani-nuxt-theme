@@ -33,23 +33,23 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@ai-sdk/google": "^3.0.79",
-    "@nuxtjs/i18n": "^9.5.0",
-    "@nuxtjs/mdc": "^0.13.0",
+    "@ai-sdk/google": "^3.0.156",
+    "@nuxtjs/i18n": "^10.6.0",
+    "@nuxtjs/mdc": "^0.23.7",
     "@nuxtjs/prismic": "^5.0.0",
     "@nuxtjs/sitemap": "^7.0.0",
     "@prismicio/client": "^7.10.0",
     "@prismicio/vue": "^5.1.0",
-    "ai": "^6.0.191",
+    "ai": "^6.0.351",
     "feed": "^5.2.1",
-    "nuxt": "^4.0.0",
+    "nuxt": "^4.6.4",
     "nuxt-gtag": "^4.0.0",
-    "nuxt-og-image": "^6.5.1",
-    "nuxt-schema-org": "^6.0.4",
+    "nuxt-og-image": "^6.10.4",
+    "nuxt-schema-org": "^6.4.3",
     "nuxt-seo-utils": "^7.0.19",
-    "vue": "^3.5.0",
+    "vue": "^3.5.48",
     "vue-router": "^4.4.0",
-    "zod": "^4.4.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.0.0",
@@ -57,15 +57,15 @@
     "@nuxt/test-utils": "^4.0.3",
     "@takumi-rs/core": "^1.5.1",
     "@types/node": "^25.9.1",
-    "@vue/test-utils": "^2.4.10",
+    "@vue/test-utils": "^2.6.0",
     "eslint": "^9.18.0",
-    "happy-dom": "^20.9.0",
+    "happy-dom": "^21.0.4",
     "husky": "^9.1.7",
     "lint-staged": "^17.0.5",
     "prettier": "^3.8.3",
     "sass": "^1.83.0",
     "typescript": "^5.6.0",
-    "vitest": "^4.1.7",
+    "vitest": "^4.1.12",
     "vue-tsc": "^3.3.2"
   }
 }

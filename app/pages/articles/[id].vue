@@ -44,10 +44,10 @@ const body = computed(() => article.value?.data.body ?? [])
 
 useHead({
   title: () => `${title.value} :: ${t('home.title')}`,
+  meta: [{ name: 'keywords', content: () => tags.value.join(', ') }],
 })
 useSeoMeta({
   description: () => subtitle.value,
-  keywords: () => tags.value.join(', '),
   ogType: 'article',
   ogTitle: () => title.value,
   twitterTitle: () => title.value,

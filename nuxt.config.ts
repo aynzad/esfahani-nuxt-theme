@@ -132,14 +132,10 @@ export default defineNuxtConfig({
       { code: 'en', language: 'en-US', file: 'en.json', dir: 'ltr' },
       { code: 'fa', language: 'fa-IR', file: 'fa.json', dir: 'rtl' },
     ],
-    lazy: true,
     detectBrowserLanguage: {
       useCookie: true,
       cookieKey: 'i18n_redirected',
       redirectOn: 'root',
-    },
-    bundle: {
-      optimizeTranslationDirective: false,
     },
   },
 
@@ -158,6 +154,12 @@ export default defineNuxtConfig({
     // Read from NUXT_PUBLIC_SITE_URL; powers sitemap, canonical, og:image and schema URLs.
     url: process.env.NUXT_PUBLIC_SITE_URL,
     name: 'Alireza Esfahani',
+  },
+
+  schemaOrg: {
+    // app.vue defines the Person itself; this only tells the module the site has an identity,
+    // otherwise it strips the home page's `about` link to it.
+    identity: 'Person',
   },
 
   ogImage: {
