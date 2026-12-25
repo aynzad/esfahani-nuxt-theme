@@ -1,6 +1,6 @@
 {
   "name": "Alireza Esfahani",
-  "short_name": "esfahani.dev",
+  "short_name": "old.esfahani.dev",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
@@ -15,6 +15,6 @@
   ],
   "theme_color": "#f5f5f5",
   "background_color": "#ffffff",
-  "start_url": "https://esfahani.dev",
+  "start_url": "/",
   "display": "standalone"
 }

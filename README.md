@@ -13,7 +13,7 @@ The **Esfahani Theme** is a multilingue NuxtJs theme which aims to modernize, or
 
 ## Live Demo
 
-Live production demo is available on [esfahani.dev](https://esfahani.dev).
+Live production demo is available on [old.esfahani.dev](https://old.esfahani.dev).
 
 ## Features
 
