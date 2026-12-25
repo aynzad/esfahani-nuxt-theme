@@ -15,6 +15,6 @@
   ],
   "theme_color": "#f5f5f5",
   "background_color": "#ffffff",
-  "start_url": "https://esfahani.dev",
+  "start_url": "/",
   "display": "standalone"
 }
